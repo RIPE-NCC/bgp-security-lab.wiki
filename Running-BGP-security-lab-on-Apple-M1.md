@@ -1,6 +1,3 @@
-Running BGP security lab on Apple M1
-====================================
-
 The newest hardware made by Apple (M1/M2) dropped CPUs by Intel and developed their own ARM-based Systems-on-Chip. Because of that, VirtualBox does not work there well (at the time of writing there is a [developer preview of VirtualBox for M1](https://www.virtualbox.org/wiki/Downloads), but it is still far from usable). There are however some working virtualisation solutions (to run native `aarch64` operating systems) as well as emulation solutions (to emulate `amd64` architecture). One of them that is freely available is [UTM](https://mac.getutm.app/). It uses QEMU behind the scenes but provide nice frontend which is very well integrated with macOS.
 
 The lab can be [installed automatically](https://github.com/RIPE-NCC/bgp-security-lab/tree/main/ubuntu-auto-install) from scratch, but we [provide pre-build images](https://ftp.ripe.net/ripe/training/academy_labs/) for M1 computers, read further.
